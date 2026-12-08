@@ -13,7 +13,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://recalldeck-ai-application.onrender.com",
+        "https://recalldeck-ai-application-frontend.onrender.com",
     ],
     allow_credentials=True,
     allow_methods=["*"],
